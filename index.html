@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Nay Chi 🩷 | Christmas Surprise</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at top, #76283f, transparent 55%),
+      linear-gradient(145deg, #180912, #54172d, #160912);
+    color: #fff4e5;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.small {
+    color: #e8c68e;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.heart {
+    font-size: 58px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+    filter: drop-shadow(0 0 15px #ff8fa8);
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.18); }
+}
+
+h1 {
+    font-size: clamp(38px, 9vw, 65px);
+    font-weight: normal;
+    margin-bottom: 15px;
+    color: #fff1df;
+    text-shadow: 0 0 25px #e8b77a66;
+}
+
+.subtitle {
+    color: #f0d5c5;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+button {
+    background: linear-gradient(135deg, #f0d49c, #c99b56);
+    color: #351421;
+    border: none;
+    padding: 15px 32px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 0 20px #e7c17b33;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 0 30px #f5d99c88;
+}
+
+.letter {
+    display: none;
+    background: linear-gradient(145deg, #fff9ef, #f4e5d5);
+    color: #542637;
+    max-width: 520px;
+    width: 100%;
+    padding: 38px 28px;
+    border-radius: 14px;
+    margin-top: 35px;
+    line-height: 2;
+    text-align: left;
+    box-shadow: 0 15px 60px #0008;
+    border: 1px solid #e7c68f;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #87374b;
+    font-weight: normal;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.letter p {
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.signature {
+    margin-top: 28px;
+    text-align: right;
+    color: #87374b;
+    font-style: italic;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #d8bcae;
+    letter-spacing: 1px;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 1;
+    text-shadow: 0 0 8px white;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    pointer-events: none;
+    z-index: 10;
+    animation: heartFloat 5s ease-out forwards;
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) scale(.5);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) scale(1.5);
+        opacity: 0;
+    }
+}
+
+.hidden-message {
+    display: none;
+    margin-top: 30px;
+    color: #f0d5c5;
+    font-style: italic;
+    animation: appear 1s ease;
+}
+
+@media(max-width: 480px) {
+    .letter {
+        padding: 28px 21px;
+    }
+
+    .letter p {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="small">
+        A LITTLE CHRISTMAS SURPRISE
+    </div>
+
+    <div class="heart">🩷</div>
+
+    <h1>Merry Christmas</h1>
+
+    <p class="subtitle">
+        For someone who makes the world<br>
+        a little brighter.
+    </p>
+
+    <button id="giftButton" onclick="openLetter()">
+        Open Your Gift 🎁
+    </button>
+
+    <div class="letter" id="letter">
+
+        <h2>Dear Nay Chi 🩷,</h2>
+
+        <p>
+            Merry Christmas, Nay Chi! 🎄
+        </p>
+
+        <p>
+            I don't really know how to put this
+            into words, but I wanted to make
+            something special for you this Christmas.
+        </p>
+
+        <p>
+            Maybe you don't realize it, but
+            your smile can make an ordinary day
+            feel a little more beautiful.
+        </p>
+
+        <p>
+            I hope life always gives you reasons
+            to smile, moments worth remembering,
+            and people who make you feel as
+            special as you truly are.
+        </p>
+
+        <p>
+            I don't know what the future holds,
+            but I'm genuinely happy that I got
+            to know someone like you.
+        </p>
+
+        <p>
+            So here's a little Christmas wish
+            from someone who quietly wishes
+            the very best for you.
+        </p>
+
+        <p>
+            May your Christmas be as lovely
+            as your smile, and may the coming
+            year bring you everything your
+            heart has been wishing for. ✨
+        </p>
+
+        <div class="signature">
+            With warm wishes and a little
+            secret admiration,<br>
+            <strong>Thuriyahtun ❤️</strong>
+        </div>
+
+    </div>
+
+    <div class="hidden-message" id="finalMessage">
+        You deserve all the beautiful things
+        in this world. Merry Christmas! ❤️
+    </div>
+
+    <footer>
+        Made with a little love by Thuriyahtun ✨
+    </footer>
+
+</div>
+
+<script>
+
+// Falling Snow
+
+for (let i = 0; i < 55; i++) {
+
+    let snow = document.createElement("div");
+
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+
+    snow.style.animationDuration =
+        (Math.random() * 6 + 5) + "s";
+
+    snow.style.animationDelay =
+        Math.random() * 5 + "s";
+
+    snow.style.fontSize =
+        (Math.random() * 12 + 8) + "px";
+
+    document.body.appendChild(snow);
+}
+
+// Open Christmas Letter
+
+let opened = false;
+
+function openLetter() {
+
+    if (opened) return;
+
+    opened = true;
+
+    document.getElementById("letter").style.display = "block";
+
+    document.getElementById("giftButton").innerHTML =
+        "Your Little Surprise ❤️";
+
+    document.getElementById("finalMessage").style.display =
+        "block";
+
+    // Floating Hearts
+
+    for (let i = 0; i < 30; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.className = "floating-heart";
+
+        heart.innerHTML = ["❤️", "💕", "🩷", "💗"][
+            Math.floor(Math.random() * 4)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDelay =
+            Math.random() * 2 + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }
+}
+
+</script>
+
+</body>
+</html>
